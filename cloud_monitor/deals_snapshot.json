@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795931269206,
+  "updatedAt": 1795934978138,
   "products": [
     {
       "id": "ornek-1",
@@ -13,10 +13,10 @@
           "brand": "",
           "gtin": "",
           "modelCode": "",
-          "price": 49997.0,
-          "previousPrice": 8399.0,
-          "dropPercent": 0.0,
-          "status": "Güncel (HTTP)",
+          "price": 9997.0,
+          "previousPrice": 49997.0,
+          "dropPercent": 80.0,
+          "status": "Güncel (Chromium)",
           "matchStatus": "REFERENCE",
           "matchScore": 100
         }
@@ -35,5 +35,16 @@
       "knownPrices": {}
     }
   ],
-  "bigDeals": []
+  "bigDeals": [
+    {
+      "title": "Örnek Ürün (GitHub üzerinden kendi ürün linklerinizle değiştirin)",
+      "site": "AMAZON",
+      "url": "https://www.amazon.com.tr/",
+      "oldPrice": 49997.0,
+      "newPrice": 9997.0,
+      "dropPercent": 80.0,
+      "comparisonSummary": "• AMAZON: 9,997.00 TL",
+      "isFromCategory": false
+    }
+  ]
 }
