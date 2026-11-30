@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796071127344,
+  "updatedAt": 1796075060860,
   "products": [
     {
       "id": "ornek-1",
@@ -16,7 +16,7 @@
           "price": null,
           "previousPrice": null,
           "dropPercent": 0.0,
-          "status": "Okunamadı (Chromium)",
+          "status": "Okunamadı (HTTP)",
           "matchStatus": "REFERENCE",
           "matchScore": 100
         }
