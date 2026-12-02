@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796167966337,
+  "updatedAt": 1796175089693,
   "products": [
     {
       "id": "ornek-1",
@@ -16,7 +16,7 @@
           "price": 329.0,
           "previousPrice": 329.0,
           "dropPercent": 0.0,
-          "status": "Güncel (Chromium)",
+          "status": "Güncel (HTTP)",
           "matchStatus": "REFERENCE",
           "matchScore": 100
         }
