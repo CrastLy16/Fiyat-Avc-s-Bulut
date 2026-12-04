@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796414321961,
+  "updatedAt": 1796417143920,
   "products": [
     {
       "id": "ornek-1",
@@ -9,7 +9,7 @@
         {
           "site": "AMAZON",
           "url": "https://www.amazon.com.tr/",
-          "title": "Amazon.com.tr",
+          "title": "",
           "brand": "",
           "gtin": "",
           "modelCode": "",
@@ -17,8 +17,8 @@
           "previousPrice": null,
           "dropPercent": 0.0,
           "status": "Okunamadı (HTTP)",
-          "matchStatus": "REFERENCE",
-          "matchScore": 100
+          "matchStatus": "UNCHECKED",
+          "matchScore": 0
         }
       ]
     }
