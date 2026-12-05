@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796469583103,
+  "updatedAt": 1796473110591,
   "products": [
     {
       "id": "ornek-1",
@@ -9,16 +9,16 @@
         {
           "site": "AMAZON",
           "url": "https://www.amazon.com.tr/",
-          "title": "Amazon.com.tr: Elektronik, bilgisayar, akıllı telefon, kitap, oyuncak, yapı market, ev, mutfak, oyun konsolları ürünleri ve daha fazlası için internet alışveriş sitesi",
+          "title": "",
           "brand": "",
           "gtin": "",
           "modelCode": "",
-          "price": 4199.0,
-          "previousPrice": 534.0,
+          "price": null,
+          "previousPrice": 4199.0,
           "dropPercent": 0.0,
-          "status": "Güncel (HTTP)",
-          "matchStatus": "REFERENCE",
-          "matchScore": 100
+          "status": "Okunamadı (HTTP)",
+          "matchStatus": "UNCHECKED",
+          "matchScore": 0
         }
       ]
     }
