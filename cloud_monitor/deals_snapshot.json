@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796557265982,
+  "updatedAt": 1796561074630,
   "products": [
     {
       "id": "ornek-1",
@@ -9,16 +9,16 @@
         {
           "site": "AMAZON",
           "url": "https://www.amazon.com.tr/",
-          "title": "Amazon.com.tr: Elektronik, bilgisayar, akıllı telefon, kitap, oyuncak, yapı market, ev, mutfak, oyun konsolları ürünleri ve daha fazlası için internet alışveriş sitesi",
+          "title": "",
           "brand": "",
           "gtin": "",
           "modelCode": "",
-          "price": 1342.0,
-          "previousPrice": 4199.0,
-          "dropPercent": 68.0,
-          "status": "Güncel (HTTP)",
-          "matchStatus": "REFERENCE",
-          "matchScore": 100
+          "price": null,
+          "previousPrice": 1342.0,
+          "dropPercent": 0.0,
+          "status": "Okunamadı (HTTP)",
+          "matchStatus": "UNCHECKED",
+          "matchScore": 0
         }
       ]
     }
@@ -35,16 +35,5 @@
       "knownPrices": {}
     }
   ],
-  "bigDeals": [
-    {
-      "title": "Örnek Ürün (GitHub üzerinden kendi ürün linklerinizle değiştirin)",
-      "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/",
-      "oldPrice": 4199.0,
-      "newPrice": 1342.0,
-      "dropPercent": 68.0,
-      "comparisonSummary": "• AMAZON: 1,342.00 TL",
-      "isFromCategory": false
-    }
-  ]
+  "bigDeals": []
 }
