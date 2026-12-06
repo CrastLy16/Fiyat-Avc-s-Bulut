@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796574976038,
+  "updatedAt": 1796578510255,
   "products": [
     {
       "id": "ornek-1",
@@ -9,16 +9,16 @@
         {
           "site": "AMAZON",
           "url": "https://www.amazon.com.tr/",
-          "title": "",
+          "title": "Üzgünüz",
           "brand": "",
           "gtin": "",
           "modelCode": "",
           "price": null,
           "previousPrice": null,
           "dropPercent": 0.0,
-          "status": "Okunamadı (HTTP)",
-          "matchStatus": "UNCHECKED",
-          "matchScore": 0
+          "status": "Okunamadı (Chromium)",
+          "matchStatus": "REFERENCE",
+          "matchScore": 100
         }
       ]
     }
