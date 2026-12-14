@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797205766719,
+  "updatedAt": 1797210261812,
   "products": [
     {
       "id": "ornek-1",
@@ -14,7 +14,7 @@
           "gtin": "",
           "modelCode": "",
           "price": 999.0,
-          "previousPrice": null,
+          "previousPrice": 999.0,
           "dropPercent": 0.0,
           "status": "Güncel (HTTP)",
           "matchStatus": "REFERENCE",
@@ -31,7 +31,7 @@
       "url": "https://www.amazon.com.tr/gp/goldbox",
       "minDropPercent": 20,
       "scannedCount": 0,
-      "status": "0 ürün tarandı (Chromium)",
+      "status": "0 ürün tarandı (HTTP)",
       "knownPrices": {}
     }
   ],
