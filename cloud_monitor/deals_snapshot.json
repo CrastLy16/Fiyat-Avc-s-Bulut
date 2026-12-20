@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797729853794,
+  "updatedAt": 1797732014401,
   "products": [
     {
       "id": "ornek-1",
@@ -13,10 +13,10 @@
           "brand": "",
           "gtin": "",
           "modelCode": "",
-          "price": 75999.0,
-          "previousPrice": 63499.0,
-          "dropPercent": 0.0,
-          "status": "Güncel (Chromium)",
+          "price": 67429.0,
+          "previousPrice": 75999.0,
+          "dropPercent": 11.3,
+          "status": "Güncel (HTTP)",
           "matchStatus": "REFERENCE",
           "matchScore": 100
         }
